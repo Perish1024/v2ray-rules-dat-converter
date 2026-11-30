@@ -113,6 +113,7 @@ payload:
     - DOMAIN-SUFFIX,trae.com.cn
     - DOMAIN-SUFFIX,trae.guru
     - DOMAIN-SUFFIX,workbuddy.cn
+    - DOMAIN-SUFFIX,workbuddy.host
     - DOMAIN-SUFFIX,xiaoaiassist.com
     - DOMAIN-SUFFIX,xiaohuanxiong.com
     - DOMAIN-SUFFIX,xiaomimimo.com

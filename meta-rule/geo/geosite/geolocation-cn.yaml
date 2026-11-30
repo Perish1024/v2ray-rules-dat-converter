@@ -61,8 +61,6 @@ payload:
     - +.123912.com
     - +.123952.com
     - +.123957.com
-    - +.123juzi.com
-    - +.123juzi.net
     - +.123pan.cn
     - +.123pan.com
     - +.123panpay.com
@@ -7159,6 +7157,7 @@ payload:
     - +.woozooo.com
     - +.woread.com.cn
     - +.workbuddy.cn
+    - +.workbuddy.host
     - +.workercn.cn
     - +.worktile.com
     - +.worldofship.cn
