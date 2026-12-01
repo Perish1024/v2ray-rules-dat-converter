@@ -14,6 +14,9 @@ payload:
     - DOMAIN-SUFFIX,butterfly-static.cn
     - DOMAIN-SUFFIX,butterflyai.cn
     - DOMAIN-SUFFIX,chatglm.cn
+    - DOMAIN-SUFFIX,chatterfly.cn
+    - DOMAIN-SUFFIX,chatterfly.tencent.com
+    - DOMAIN-SUFFIX,chatterflycdn.com
     - DOMAIN-SUFFIX,clawhub-mirror.com
     - DOMAIN-SUFFIX,codebuddy.cn
     - DOMAIN-SUFFIX,coze-dns-01.com

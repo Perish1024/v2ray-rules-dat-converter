@@ -1664,6 +1664,8 @@ payload:
     - DOMAIN-SUFFIX,chatglm.cn
     - DOMAIN-SUFFIX,chatqidian.cn
     - DOMAIN-SUFFIX,chatqidian.net
+    - DOMAIN-SUFFIX,chatterfly.cn
+    - DOMAIN-SUFFIX,chatterflycdn.com
     - DOMAIN-SUFFIX,chattext.cn
     - DOMAIN-SUFFIX,chatwrite.net
     - DOMAIN-SUFFIX,chatxiaoxiang.com
@@ -3103,6 +3105,7 @@ payload:
     - DOMAIN-SUFFIX,gitdrone.cn
     - DOMAIN-SUFFIX,gitee.com
     - DOMAIN-SUFFIX,gitee.io
+    - DOMAIN-SUFFIX,giteeusercontent.com
     - DOMAIN-SUFFIX,gitv.cn
     - DOMAIN-SUFFIX,gitv.tv
     - DOMAIN-SUFFIX,gjgbdszt.cn
