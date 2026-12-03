@@ -9106,6 +9106,7 @@ payload:
     - DOMAIN-SUFFIX,95xiu.com
     - DOMAIN-SUFFIX,95ye.com
     - DOMAIN-SUFFIX,95yijing.com
+    - DOMAIN-SUFFIX,95ykf.com
     - DOMAIN-SUFFIX,960123.com
     - DOMAIN-SUFFIX,960638.com
     - DOMAIN-SUFFIX,96090090.com
@@ -21370,6 +21371,7 @@ payload:
     - DOMAIN-SUFFIX,chinahosesupply.com
     - DOMAIN-SUFFIX,chinahotelgz.com
     - DOMAIN-SUFFIX,chinahpa.org
+    - DOMAIN-SUFFIX,chinahpsy.com
     - DOMAIN-SUFFIX,chinahqjjw.com
     - DOMAIN-SUFFIX,chinahr.com
     - DOMAIN-SUFFIX,chinahrt.com
@@ -64092,6 +64094,7 @@ payload:
     - DOMAIN-SUFFIX,meiyujt.net
     - DOMAIN-SUFFIX,meiyuko.com
     - DOMAIN-SUFFIX,meiyuwang.com
+    - DOMAIN-SUFFIX,meizgd.com
     - DOMAIN-SUFFIX,meizhan.com
     - DOMAIN-SUFFIX,meizhandian.com
     - DOMAIN-SUFFIX,meizhanggui.cc
@@ -73514,7 +73517,9 @@ payload:
     - DOMAIN-SUFFIX,qifeng-safety.com
     - DOMAIN-SUFFIX,qifeng.com
     - DOMAIN-SUFFIX,qifenxiao.com
+    - DOMAIN-SUFFIX,qifu.com
     - DOMAIN-SUFFIX,qifu.me
+    - DOMAIN-SUFFIX,qifu.tech
     - DOMAIN-SUFFIX,qifuip.com
     - DOMAIN-SUFFIX,qigonggate.com
     - DOMAIN-SUFFIX,qigongworld.net
@@ -83646,6 +83651,7 @@ payload:
     - DOMAIN-SUFFIX,styles-sys.com
     - DOMAIN-SUFFIX,stzc.com
     - DOMAIN-SUFFIX,stztz.com
+    - DOMAIN-SUFFIX,stzy.com
     - DOMAIN-SUFFIX,stzzx.com
     - DOMAIN-SUFFIX,su-jiao.com
     - DOMAIN-SUFFIX,su-long.com
@@ -91472,6 +91478,7 @@ payload:
     - DOMAIN-SUFFIX,viczz.com
     - DOMAIN-SUFFIX,vid12060hl.com
     - DOMAIN-SUFFIX,viday.org
+    - DOMAIN-SUFFIX,vidda.tv
     - DOMAIN-SUFFIX,videaba.com
     - DOMAIN-SUFFIX,videasoft.com
     - DOMAIN-SUFFIX,video-study.com

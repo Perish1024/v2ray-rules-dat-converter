@@ -1099,6 +1099,7 @@ payload:
     - +.bjd.com.cn
     - +.bjinfobank.com
     - +.bjnews.com.cn
+    - +.bjsubway.com
     - +.bjyouth.net
     - +.bkapigw.com
     - +.bkapps.com
@@ -2125,6 +2126,7 @@ payload:
     - +.ctripteam.com
     - +.ctsbw.com
     - +.ctsec.com
+    - +.cttic.cn
     - +.ctvpost.com
     - +.ctwcdn.cn
     - +.ctxcdn.cn
@@ -3015,6 +3017,7 @@ payload:
     - +.gdctyiptv.cn
     - +.gdjdxy.com
     - +.gdliontech.com
+    - +.gdpass.com
     - +.gdrc.com
     - +.geekbang.org
     - +.geekpark.net
@@ -3216,6 +3219,10 @@ payload:
     - +.gzctyiptv.cn
     - +.gzjkoa.com
     - +.gzlzfm.com
+    - +.gzmtr.cc
+    - +.gzmtr.cn
+    - +.gzmtr.com
+    - +.gzmtrticket.com
     - +.gztv.com
     - +.gzurl.cn
     - +.gzwanju.com
@@ -4582,6 +4589,7 @@ payload:
     - +.lingkou.xyz
     - +.linglong.space
     - +.linglonglife.com
+    - +.lingnanpass.com
     - +.lingshoujia.com
     - +.lingxigames.com
     - +.lingxing.com
@@ -5910,6 +5918,7 @@ payload:
     - +.shenjing.com
     - +.shenmayouxi.com
     - +.shenzhenair.com
+    - +.shenzhenmc.com
     - +.shenzhentong.com
     - +.sheui.com
     - +.shfft.com
@@ -6202,6 +6211,7 @@ payload:
     - +.szhk.com
     - +.szjlc.cn
     - +.szlcsc.com
+    - +.szmc.net
     - +.sznews.com
     - +.szpgm.com
     - +.szse.cn
@@ -7693,6 +7703,7 @@ payload:
     - +.youzu.com
     - +.yowhale.com
     - +.yoyojie.com
+    - +.yoyoticket.com
     - +.yoyou.com
     - +.ypppt.com
     - +.yqb.com
