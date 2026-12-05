@@ -18437,6 +18437,7 @@ payload:
     - DOMAIN-SUFFIX,open.firstory.me
     - DOMAIN-SUFFIX,openai.com
     - DOMAIN-SUFFIX,openai.org
+    - DOMAIN-SUFFIX,openaimerge.com
     - DOMAIN-SUFFIX,openamt.com
     - DOMAIN-SUFFIX,openapiplatform.com
     - DOMAIN-SUFFIX,openapiservice.com
@@ -21142,6 +21143,7 @@ payload:
     - DOMAIN-SUFFIX,search.aol.com
     - DOMAIN-SUFFIX,search.com
     - DOMAIN-SUFFIX,search.xxx
+    - DOMAIN-SUFFIX,searchgpt.com
     - DOMAIN-SUFFIX,searchlightpictures.com
     - DOMAIN-SUFFIX,searx.me
     - DOMAIN-SUFFIX,seasidestory.tokyo
