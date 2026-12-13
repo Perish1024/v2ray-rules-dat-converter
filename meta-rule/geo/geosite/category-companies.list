@@ -7643,7 +7643,11 @@ adv.rustore.ru
 adv.vk.ru
 advk.vk.ru
 ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alt-r.my.com
 alt1-mtalk.google.com
@@ -7672,6 +7676,7 @@ analytics.vk.ru
 android.googlesource.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 aod-ssl.itunes.apple.com
 aod.itunes.apple.com
 api-edge.apps.apple.com
@@ -8448,6 +8453,7 @@ weather-data.apple.com.akadns.net
 weather-map.apple.com
 weather-map2.apple.com
 weatherkit.apple.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 whiteline.mail.ru
 windbg.download.prss.microsoft.com
