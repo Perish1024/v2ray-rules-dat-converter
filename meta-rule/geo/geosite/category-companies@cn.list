@@ -349,6 +349,7 @@ adservice.google.com
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -749,6 +750,7 @@ s4.mzstatic.com
 s5.mzstatic.com
 safebrowsing-cache.google.com
 safebrowsing.googleapis.com
+sandbox.itunes.apple.com
 sdx.microsoft.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
