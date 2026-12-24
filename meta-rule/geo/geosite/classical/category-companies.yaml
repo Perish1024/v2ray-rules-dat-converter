@@ -56,13 +56,17 @@ payload:
     - DOMAIN,adv.rustore.ru
     - DOMAIN,adv.vk.ru
     - DOMAIN,advk.vk.ru
-    - DOMAIN,ai.google.dev
     - DOMAIN,aicode.clients.google.com
     - DOMAIN,aicode.clients6.google.com
+    - DOMAIN,aicode.googleapis.com
+    - DOMAIN,aida.googleapis.com
+    - DOMAIN,aisandbox-pa.googleapis.com
     - DOMAIN,alkalicore-pa.clients.google.com
     - DOMAIN,alkalicore-pa.clients6.google.com
     - DOMAIN,alkalimakersuite-pa.clients.google.com
     - DOMAIN,alkalimakersuite-pa.clients6.google.com
+    - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+    - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
     - DOMAIN,alt-r.my.com
     - DOMAIN,alt1-mtalk.google.com
     - DOMAIN,alt2-mtalk.google.com
@@ -336,8 +340,10 @@ payload:
     - DOMAIN,g1.gstatic.com
     - DOMAIN,g2.gstatic.com
     - DOMAIN,g3.gstatic.com
+    - DOMAIN,geller-pa.googleapis.com
     - DOMAIN,geminiweb-pa.clients.google.com
     - DOMAIN,geminiweb-pa.clients6.google.com
+    - DOMAIN,generativelanguage.googleapis.com
     - DOMAIN,gigabyte2.azureedge.net
     - DOMAIN,github-api.arkoselabs.com
     - DOMAIN,github-cloud.s3.amazonaws.com
@@ -478,6 +484,7 @@ payload:
     - DOMAIN,ksn-url.geoksn.kaspersky.com
     - DOMAIN,ksn-verdict-geo.kaspersky-labs.com
     - DOMAIN,ksn-verdict.geoksn.kaspersky.com
+    - DOMAIN,labstailwind.pa.googleapis.com
     - DOMAIN,lex.download.prss.microsoft.com
     - DOMAIN,lexuat.download.prss.microsoft.com
     - DOMAIN,lgelectronics.122.2o7.net
@@ -589,6 +596,7 @@ payload:
     - DOMAIN,poshtestgallery.cloudapp.net
     - DOMAIN,practivate.adobe.com
     - DOMAIN,preprod-publicca.googleapis.com
+    - DOMAIN,proactivebackend-pa.googleapis.com
     - DOMAIN,probe.siri.apple.com
     - DOMAIN,prod-controlbe.floonet.goog
     - DOMAIN,prod-databe.floonet.goog
@@ -644,6 +652,7 @@ payload:
     - DOMAIN,reklama.mail.ru
     - DOMAIN,report.ap.yandex-net.ru
     - DOMAIN,rink.hockeyapp.net
+    - DOMAIN,robinfrontend-pa.googleapis.com
     - DOMAIN,rs.mail.ru
     - DOMAIN,rsm.download.prss.microsoft.com
     - DOMAIN,rt.services.visualstudio.com
@@ -1236,6 +1245,7 @@ payload:
     - DOMAIN-SUFFIX,affinity.api.serifservices.com
     - DOMAIN-SUFFIX,affinity.studio
     - DOMAIN-SUFFIX,aggresmart.com
+    - DOMAIN-SUFFIX,ai.dev
     - DOMAIN-SUFFIX,ai.studio
     - DOMAIN-SUFFIX,air-watch.com
     - DOMAIN-SUFFIX,airgonetworks.com
