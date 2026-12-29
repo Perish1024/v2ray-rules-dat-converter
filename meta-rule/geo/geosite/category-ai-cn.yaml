@@ -40,6 +40,7 @@ payload:
     - +.diandianlife.top
     - +.doubao-dev.com
     - +.doubao.com
+    - +.doubao.link
     - +.doubaoapps.com
     - +.doubaocdn.com
     - +.doudou.com
@@ -82,7 +83,9 @@ payload:
     - +.miaoyanai.com
     - +.mimo.mi.com
     - +.mimo.xiaomi.com
+    - +.minimax.cn
     - +.minimaxi.com
+    - +.modelscope.cn
     - +.moonshot.cn
     - +.myparallelstory.com
     - +.n.cn
@@ -96,6 +99,7 @@ payload:
     - +.qianwen.aliyun.com
     - +.qianwen.com
     - +.qianwenai.com
+    - +.qianwenaiapi.com
     - +.rwkv.cn
     - +.rwkv.com
     - +.safeskill.cn
@@ -106,6 +110,7 @@ payload:
     - +.sensenova.cn
     - +.sensetime.com
     - +.shunjing.xin
+    - +.siliconflow.cn
     - +.skillhub.cn
     - +.sleeplesshorizon.cn
     - +.stepfun.com

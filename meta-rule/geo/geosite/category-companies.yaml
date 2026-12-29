@@ -5962,6 +5962,7 @@ payload:
     - +.reg.com
     - +.reg.ru
     - +.registeridm.com
+    - +.regprivate.ru
     - +.relap.mail.ru
     - +.relateiq.com
     - +.renderingtoolkit.org
@@ -6409,6 +6410,8 @@ payload:
     - +.sun.com
     - +.sundanceignite2016.com
     - +.sundayready.com
+    - +.suno.ai
+    - +.suno.com
     - +.supersrv.de
     - +.support-uber.com
     - +.supportfacebook.com
@@ -7882,6 +7885,7 @@ payload:
     - developer.microsoft.com
     - developer.microsoft.com
     - developers.facebook.com
+    - device-config.pcms.apple.com
     - devimages-cdn.apple.com
     - devstreaming-cdn.apple.com
     - dfp6rglgjqszk.cloudfront.net
@@ -8223,26 +8227,6 @@ payload:
     - prod.databe.floonet.goog
     - prodforza.blob.core.windows.net
     - production-copilot-host-westus.webpubsub.azure.com
-    - productionresultssa0.blob.core.windows.net
-    - productionresultssa1.blob.core.windows.net
-    - productionresultssa10.blob.core.windows.net
-    - productionresultssa11.blob.core.windows.net
-    - productionresultssa12.blob.core.windows.net
-    - productionresultssa13.blob.core.windows.net
-    - productionresultssa14.blob.core.windows.net
-    - productionresultssa15.blob.core.windows.net
-    - productionresultssa16.blob.core.windows.net
-    - productionresultssa17.blob.core.windows.net
-    - productionresultssa18.blob.core.windows.net
-    - productionresultssa19.blob.core.windows.net
-    - productionresultssa2.blob.core.windows.net
-    - productionresultssa3.blob.core.windows.net
-    - productionresultssa4.blob.core.windows.net
-    - productionresultssa5.blob.core.windows.net
-    - productionresultssa6.blob.core.windows.net
-    - productionresultssa7.blob.core.windows.net
-    - productionresultssa8.blob.core.windows.net
-    - productionresultssa9.blob.core.windows.net
     - psg-int-centralus.cloudapp.net
     - psg-int-eastus.cloudapp.net
     - publicassets.cdn-apple.com
