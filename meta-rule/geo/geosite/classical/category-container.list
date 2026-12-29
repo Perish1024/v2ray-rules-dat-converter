@@ -1,4 +1,5 @@
 DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws

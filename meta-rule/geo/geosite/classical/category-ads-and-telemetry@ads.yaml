@@ -9,6 +9,7 @@ payload:
     - DOMAIN,adblogger.vk.ru
     - DOMAIN,adeventtracker.spotify.com
     - DOMAIN,adfstat.yandex.ru
+    - DOMAIN,ads-api.twitter.com
     - DOMAIN,ads-gate.wildberries.ru
     - DOMAIN,ads-img.mozilla.org
     - DOMAIN,ads-integration.rustore.ru
@@ -74,7 +75,6 @@ payload:
     - DOMAIN,api.mindbox.ru
     - DOMAIN,apilog-web.acfun.cn
     - DOMAIN,apilog-web.acfun.cn
-    - DOMAIN,apilog-web.acfun.cn
     - DOMAIN,b2.mail.ru
     - DOMAIN,beginners-adv.ozon.ru
     - DOMAIN,bloodhound.spotify.com
@@ -97,14 +97,10 @@ payload:
     - DOMAIN,log.strm.yandex.ru
     - DOMAIN,log3-applog-hl.fqnovel.com
     - DOMAIN,log3-applog-hl.fqnovel.com
-    - DOMAIN,log3-applog-hl.fqnovel.com
-    - DOMAIN,log3-applog.fqnovel.com
     - DOMAIN,log3-applog.fqnovel.com
     - DOMAIN,log3-applog.fqnovel.com
     - DOMAIN,log5-applog-hl.fqnovel.com
     - DOMAIN,log5-applog-hl.fqnovel.com
-    - DOMAIN,log5-applog-hl.fqnovel.com
-    - DOMAIN,log5-applog.fqnovel.com
     - DOMAIN,log5-applog.fqnovel.com
     - DOMAIN,log5-applog.fqnovel.com
     - DOMAIN,loyalnost-adv.ozon.ru
@@ -149,14 +145,10 @@ payload:
     - DOMAIN,rs.mail.ru
     - DOMAIN,rtlog3-applog-hl.fqnovel.com
     - DOMAIN,rtlog3-applog-hl.fqnovel.com
-    - DOMAIN,rtlog3-applog-hl.fqnovel.com
-    - DOMAIN,rtlog3-applog.fqnovel.com
     - DOMAIN,rtlog3-applog.fqnovel.com
     - DOMAIN,rtlog3-applog.fqnovel.com
     - DOMAIN,rtlog5-applog-hl.fqnovel.com
     - DOMAIN,rtlog5-applog-hl.fqnovel.com
-    - DOMAIN,rtlog5-applog-hl.fqnovel.com
-    - DOMAIN,rtlog5-applog.fqnovel.com
     - DOMAIN,rtlog5-applog.fqnovel.com
     - DOMAIN,rtlog5-applog.fqnovel.com
     - DOMAIN,sentry-ng.g.smailru.net
@@ -200,7 +192,6 @@ payload:
     - DOMAIN,stats.rustore.ru
     - DOMAIN,stats.telega.info
     - DOMAIN,stats.telega.info
-    - DOMAIN,stats.vk-portal.net
     - DOMAIN,stats.vk-portal.net
     - DOMAIN,stats.vk-portal.net
     - DOMAIN,t.mail.ru
@@ -261,10 +252,8 @@ payload:
     - DOMAIN-SUFFIX,adash-c.ut.taobao.com
     - DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
     - DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
-    - DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
     - DOMAIN-SUFFIX,adash.m.taobao.com
     - DOMAIN-SUFFIX,adash.m.taobao.com
-    - DOMAIN-SUFFIX,adash.man.aliyuncs.com
     - DOMAIN-SUFFIX,adash.man.aliyuncs.com
     - DOMAIN-SUFFIX,adash.man.aliyuncs.com
     - DOMAIN-SUFFIX,adashbc.m.taobao.com
@@ -275,11 +264,8 @@ payload:
     - DOMAIN-SUFFIX,adashx.m.taobao.com
     - DOMAIN-SUFFIX,adashx.ut.amap.com
     - DOMAIN-SUFFIX,adashx.ut.amap.com
-    - DOMAIN-SUFFIX,adashx.ut.amap.com
     - DOMAIN-SUFFIX,adashx.ut.ele.me
     - DOMAIN-SUFFIX,adashx.ut.ele.me
-    - DOMAIN-SUFFIX,adashx.ut.ele.me
-    - DOMAIN-SUFFIX,adashx.ut.youku.com
     - DOMAIN-SUFFIX,adashx.ut.youku.com
     - DOMAIN-SUFFIX,adashx.ut.youku.com
     - DOMAIN-SUFFIX,adashx4ae.ut.taobao.com
@@ -311,8 +297,10 @@ payload:
     - DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
     - DOMAIN-SUFFIX,ads-api-t.my7v.com
     - DOMAIN-SUFFIX,ads-api.duolingo.com
+    - DOMAIN-SUFFIX,ads-api.tiktok.com
     - DOMAIN-SUFFIX,ads-o.res.leiniao.com
     - DOMAIN-SUFFIX,ads-pixiv.net
+    - DOMAIN-SUFFIX,ads-sg.tiktok.com
     - DOMAIN-SUFFIX,ads-twitter.com
     - DOMAIN-SUFFIX,ads-union.jd.com
     - DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -323,6 +311,7 @@ payload:
     - DOMAIN-SUFFIX,ads.service.kugou.com
     - DOMAIN-SUFFIX,ads.sina.com
     - DOMAIN-SUFFIX,ads.sohu.com
+    - DOMAIN-SUFFIX,ads.tiktok.com
     - DOMAIN-SUFFIX,ads.uc.cn
     - DOMAIN-SUFFIX,ads.union.jd.com
     - DOMAIN-SUFFIX,ads.unitychina.cn
@@ -384,14 +373,10 @@ payload:
     - DOMAIN-SUFFIX,alitui.weibo.com
     - DOMAIN-SUFFIX,alog.umeng.com
     - DOMAIN-SUFFIX,alog.umeng.com
-    - DOMAIN-SUFFIX,alog.umeng.com
-    - DOMAIN-SUFFIX,alog.umengcloud.com
     - DOMAIN-SUFFIX,alog.umengcloud.com
     - DOMAIN-SUFFIX,alog.umengcloud.com
     - DOMAIN-SUFFIX,alogs.umeng.com
     - DOMAIN-SUFFIX,alogs.umeng.com
-    - DOMAIN-SUFFIX,alogs.umeng.com
-    - DOMAIN-SUFFIX,alogus.umeng.com
     - DOMAIN-SUFFIX,alogus.umeng.com
     - DOMAIN-SUFFIX,alogus.umeng.com
     - DOMAIN-SUFFIX,alt-ad.mail.ru
@@ -403,7 +388,6 @@ payload:
     - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
     - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
     - DOMAIN-SUFFIX,analytics.facebook.com
-    - DOMAIN-SUFFIX,analytics.tiktok.com
     - DOMAIN-SUFFIX,analytics.vk.com
     - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
     - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
@@ -452,7 +436,6 @@ payload:
     - DOMAIN-SUFFIX,audid.umeng.com
     - DOMAIN-SUFFIX,badjs.weixinbridge.com
     - DOMAIN-SUFFIX,badjs.weixinbridge.com
-    - DOMAIN-SUFFIX,badjs.weixinbridge.com
     - DOMAIN-SUFFIX,baichuan-sdk.alicdn.com
     - DOMAIN-SUFFIX,baifen.music.baidu.com
     - DOMAIN-SUFFIX,bds.snssdk.com
@@ -470,8 +453,6 @@ payload:
     - DOMAIN-SUFFIX,bluekai.com
     - DOMAIN-SUFFIX,browser.events.data.msn.cn
     - DOMAIN-SUFFIX,browser.events.data.msn.cn
-    - DOMAIN-SUFFIX,browser.events.data.msn.cn
-    - DOMAIN-SUFFIX,browser.events.data.msn.com
     - DOMAIN-SUFFIX,browser.events.data.msn.com
     - DOMAIN-SUFFIX,browser.events.data.msn.com
     - DOMAIN-SUFFIX,bs.yandex.ru
@@ -502,13 +483,10 @@ payload:
     - DOMAIN-SUFFIX,click.uve.weibo.com
     - DOMAIN-SUFFIX,clickstream.sberbank.ru
     - DOMAIN-SUFFIX,clickstream.sberbank.ru
-    - DOMAIN-SUFFIX,clickstream.sberbank.ru
     - DOMAIN-SUFFIX,cloudpush.iqiyi.com
     - DOMAIN-SUFFIX,cm.baidu.com
     - DOMAIN-SUFFIX,cnlogs.umeng.com
     - DOMAIN-SUFFIX,cnlogs.umeng.com
-    - DOMAIN-SUFFIX,cnlogs.umeng.com
-    - DOMAIN-SUFFIX,cnlogs.umengcloud.com
     - DOMAIN-SUFFIX,cnlogs.umengcloud.com
     - DOMAIN-SUFFIX,cnlogs.umengcloud.com
     - DOMAIN-SUFFIX,collector.xhamster.com
@@ -553,14 +531,12 @@ payload:
     - DOMAIN-SUFFIX,dt.dbankcloud.ru
     - DOMAIN-SUFFIX,dualstack-logs.amap.com
     - DOMAIN-SUFFIX,dualstack-logs.amap.com
-    - DOMAIN-SUFFIX,dualstack-logs.amap.com
     - DOMAIN-SUFFIX,duiwai.baidu.com
     - DOMAIN-SUFFIX,dup.baidustatic.com
     - DOMAIN-SUFFIX,e.kuaishou.cn
     - DOMAIN-SUFFIX,e.kuaishou.com
     - DOMAIN-SUFFIX,e.mindbox.ru
     - DOMAIN-SUFFIX,e.qq.com
-    - DOMAIN-SUFFIX,e.stat.ykimg.com
     - DOMAIN-SUFFIX,e.stat.ykimg.com
     - DOMAIN-SUFFIX,e.stat.ykimg.com
     - DOMAIN-SUFFIX,eclick.baidu.com
@@ -626,10 +602,8 @@ payload:
     - DOMAIN-SUFFIX,guanggaoad.youku.com
     - DOMAIN-SUFFIX,h-adashx.ut.ele.me
     - DOMAIN-SUFFIX,h-adashx.ut.ele.me
-    - DOMAIN-SUFFIX,h-adashx.ut.ele.me
     - DOMAIN-SUFFIX,h-adashx.ut.taobao.com
     - DOMAIN-SUFFIX,h-adashx.ut.taobao.com
-    - DOMAIN-SUFFIX,h-adashx.ut.youku.com
     - DOMAIN-SUFFIX,h-adashx.ut.youku.com
     - DOMAIN-SUFFIX,h-adashx.ut.youku.com
     - DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
@@ -682,7 +656,6 @@ payload:
     - DOMAIN-SUFFIX,log-upload.mihoyo.com
     - DOMAIN-SUFFIX,log.dzen.ru
     - DOMAIN-SUFFIX,log.dzen.ru
-    - DOMAIN-SUFFIX,log.dzen.ru
     - DOMAIN-SUFFIX,log.hunantv.com
     - DOMAIN-SUFFIX,log.hunantv.com
     - DOMAIN-SUFFIX,log.mix.sina.com.cn
@@ -701,10 +674,8 @@ payload:
     - DOMAIN-SUFFIX,logger.qmai.cn
     - DOMAIN-SUFFIX,logs.amap.com
     - DOMAIN-SUFFIX,logs.amap.com
-    - DOMAIN-SUFFIX,logs.amap.com
     - DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
     - DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
-    - DOMAIN-SUFFIX,lstat.youku.com
     - DOMAIN-SUFFIX,lstat.youku.com
     - DOMAIN-SUFFIX,lstat.youku.com
     - DOMAIN-SUFFIX,lu.sogou.com
@@ -746,7 +717,6 @@ payload:
     - DOMAIN-SUFFIX,mobilemsg.youku.com
     - DOMAIN-SUFFIX,monitor.music.qq.com
     - DOMAIN-SUFFIX,monitor.music.qq.com
-    - DOMAIN-SUFFIX,monitor.music.qq.com
     - DOMAIN-SUFFIX,monitor.uu.qq.com
     - DOMAIN-SUFFIX,monitor.uu.qq.com
     - DOMAIN-SUFFIX,mountain.zhidao.baidu.com
@@ -776,7 +746,6 @@ payload:
     - DOMAIN-SUFFIX,optimus-ads.amap.com
     - DOMAIN-SUFFIX,p-log.ykimg.com
     - DOMAIN-SUFFIX,p-log.ykimg.com
-    - DOMAIN-SUFFIX,p-log.ykimg.com
     - DOMAIN-SUFFIX,p.aty.sohu.com
     - DOMAIN-SUFFIX,p4p.sina.com.cn
     - DOMAIN-SUFFIX,pagead.l.google.com
@@ -795,7 +764,6 @@ payload:
     - DOMAIN-SUFFIX,partnerad.l.google.com
     - DOMAIN-SUFFIX,passport-log.youku.com
     - DOMAIN-SUFFIX,passport-log.youku.com
-    - DOMAIN-SUFFIX,passport-log.youku.com
     - DOMAIN-SUFFIX,pb.i.sogou.com
     - DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
     - DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
@@ -811,7 +779,6 @@ payload:
     - DOMAIN-SUFFIX,pingjs.qq.com
     - DOMAIN-SUFFIX,pixel.facebook.com
     - DOMAIN-SUFFIX,pl.youku.com
-    - DOMAIN-SUFFIX,plbslog.umeng.com
     - DOMAIN-SUFFIX,plbslog.umeng.com
     - DOMAIN-SUFFIX,plbslog.umeng.com
     - DOMAIN-SUFFIX,pmir.3g.qq.com
@@ -838,7 +805,6 @@ payload:
     - DOMAIN-SUFFIX,report.qqweb.qq.com
     - DOMAIN-SUFFIX,report.tencentmusic.com
     - DOMAIN-SUFFIX,report.tencentmusic.com
-    - DOMAIN-SUFFIX,report.tencentmusic.com
     - DOMAIN-SUFFIX,res.hunantv.com
     - DOMAIN-SUFFIX,resolve.umeng.com
     - DOMAIN-SUFFIX,retcode.taobao.com
@@ -846,7 +812,6 @@ payload:
     - DOMAIN-SUFFIX,rmonitor.qq.com
     - DOMAIN-SUFFIX,rmonitor.qq.com
     - DOMAIN-SUFFIX,rs.sinajs.cn
-    - DOMAIN-SUFFIX,s-adashx.ut.youku.com
     - DOMAIN-SUFFIX,s-adashx.ut.youku.com
     - DOMAIN-SUFFIX,s-adashx.ut.youku.com
     - DOMAIN-SUFFIX,s.360.cn
@@ -861,6 +826,10 @@ payload:
     - DOMAIN-SUFFIX,sbermarketing.ru
     - DOMAIN-SUFFIX,sclick.baidu.com
     - DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
+    - DOMAIN-SUFFIX,segment.com
+    - DOMAIN-SUFFIX,segment.io
+    - DOMAIN-SUFFIX,segmenthub.com
+    - DOMAIN-SUFFIX,segmentify.com
     - DOMAIN-SUFFIX,sentry.d.mi.com
     - DOMAIN-SUFFIX,sentry.d.mi.com
     - DOMAIN-SUFFIX,sentry.d.xiaomi.net
@@ -889,11 +858,8 @@ payload:
     - DOMAIN-SUFFIX,stat.m.jd.com
     - DOMAIN-SUFFIX,stat.y.qq.com
     - DOMAIN-SUFFIX,stat.y.qq.com
-    - DOMAIN-SUFFIX,stat.y.qq.com
     - DOMAIN-SUFFIX,stat.youku.com
     - DOMAIN-SUFFIX,stat.youku.com
-    - DOMAIN-SUFFIX,stat.youku.com
-    - DOMAIN-SUFFIX,statis.api.3g.youku.com
     - DOMAIN-SUFFIX,statis.api.3g.youku.com
     - DOMAIN-SUFFIX,statis.api.3g.youku.com
     - DOMAIN-SUFFIX,stats.music.xiaomi.com
@@ -937,8 +903,6 @@ payload:
     - DOMAIN-SUFFIX,ugdtimg.com
     - DOMAIN-SUFFIX,ulogs.umeng.com
     - DOMAIN-SUFFIX,ulogs.umeng.com
-    - DOMAIN-SUFFIX,ulogs.umeng.com
-    - DOMAIN-SUFFIX,ulogs.umengcloud.com
     - DOMAIN-SUFFIX,ulogs.umengcloud.com
     - DOMAIN-SUFFIX,ulogs.umengcloud.com
     - DOMAIN-SUFFIX,union.baidu.com
@@ -951,16 +915,12 @@ payload:
     - DOMAIN-SUFFIX,utoken.umeng.com
     - DOMAIN-SUFFIX,v6-adashx.ut.amap.com
     - DOMAIN-SUFFIX,v6-adashx.ut.amap.com
-    - DOMAIN-SUFFIX,v6-adashx.ut.amap.com
     - DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
     - DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
-    - DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
-    - DOMAIN-SUFFIX,v6-adashx.ut.ele.me
     - DOMAIN-SUFFIX,v6-adashx.ut.ele.me
     - DOMAIN-SUFFIX,v6-adashx.ut.ele.me
     - DOMAIN-SUFFIX,v6-adashx.ut.taobao.com
     - DOMAIN-SUFFIX,v6-adashx.ut.taobao.com
-    - DOMAIN-SUFFIX,v6-adashx.ut.youku.com
     - DOMAIN-SUFFIX,v6-adashx.ut.youku.com
     - DOMAIN-SUFFIX,v6-adashx.ut.youku.com
     - DOMAIN-SUFFIX,vk-analytics.ru

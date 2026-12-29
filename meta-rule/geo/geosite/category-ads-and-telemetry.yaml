@@ -45,10 +45,8 @@ payload:
     - +.adash-c.ut.taobao.com
     - +.adash-emas.cn-hangzhou.aliyuncs.com
     - +.adash-emas.cn-hangzhou.aliyuncs.com
-    - +.adash-emas.cn-hangzhou.aliyuncs.com
     - +.adash.m.taobao.com
     - +.adash.m.taobao.com
-    - +.adash.man.aliyuncs.com
     - +.adash.man.aliyuncs.com
     - +.adash.man.aliyuncs.com
     - +.adashbc.m.taobao.com
@@ -59,11 +57,8 @@ payload:
     - +.adashx.m.taobao.com
     - +.adashx.ut.amap.com
     - +.adashx.ut.amap.com
-    - +.adashx.ut.amap.com
     - +.adashx.ut.ele.me
     - +.adashx.ut.ele.me
-    - +.adashx.ut.ele.me
-    - +.adashx.ut.youku.com
     - +.adashx.ut.youku.com
     - +.adashx.ut.youku.com
     - +.adashx4ae.ut.taobao.com
@@ -101,8 +96,10 @@ payload:
     - +.ads-api-o.api.leiniao.com
     - +.ads-api-t.my7v.com
     - +.ads-api.duolingo.com
+    - +.ads-api.tiktok.com
     - +.ads-o.res.leiniao.com
     - +.ads-pixiv.net
+    - +.ads-sg.tiktok.com
     - +.ads-twitter.com
     - +.ads-union.jd.com
     - +.ads-uo.api.leiniao.com
@@ -115,6 +112,7 @@ payload:
     - +.ads.service.kugou.com
     - +.ads.sina.com
     - +.ads.sohu.com
+    - +.ads.tiktok.com
     - +.ads.trafficjunky.net
     - +.ads.uc.cn
     - +.ads.union.jd.com
@@ -184,14 +182,10 @@ payload:
     - +.alitui.weibo.com
     - +.alog.umeng.com
     - +.alog.umeng.com
-    - +.alog.umeng.com
-    - +.alog.umengcloud.com
     - +.alog.umengcloud.com
     - +.alog.umengcloud.com
     - +.alogs.umeng.com
     - +.alogs.umeng.com
-    - +.alogs.umeng.com
-    - +.alogus.umeng.com
     - +.alogus.umeng.com
     - +.alogus.umeng.com
     - +.alt-ad.mail.ru
@@ -199,6 +193,7 @@ payload:
     - +.an.yandex.ru
     - +.analytics-alv.google.com
     - +.analytics-data.io
+    - +.analytics-sg.tiktok.com
     - +.analytics.163.com
     - +.analytics.163.com
     - +.analytics.cloud.unity3d.com
@@ -230,6 +225,7 @@ payload:
     - +.app-measurement-cn.com
     - +.app-measurement.com
     - +.apple.www.letv.com
+    - +.applicationinsights.azure.com
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.applogcdn.com
@@ -243,6 +239,7 @@ payload:
     - +.appmetrica.yandex.ru
     - +.appmetrica.yango.com
     - +.appmetrica.yango.com
+    - +.appsflyer.com
     - +.appsflyersdk.com
     - +.apptracer.ru
     - +.apptracer.ru
@@ -261,7 +258,6 @@ payload:
     - +.atom-data.io
     - +.atrace.chelaile.net.cn
     - +.audid.umeng.com
-    - +.badjs.weixinbridge.com
     - +.badjs.weixinbridge.com
     - +.badjs.weixinbridge.com
     - +.baichuan-sdk.alicdn.com
@@ -283,8 +279,6 @@ payload:
     - +.bluekai.com
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
     - +.browser.events.data.msn.com
     - +.browser.events.data.msn.com
     - +.bs.yandex.ru
@@ -292,6 +286,7 @@ payload:
     - +.btrace.qq.com
     - +.bugly.qq.com
     - +.bugly.qq.com
+    - +.bugsnag.com
     - +.byteadverts.com
     - +.bzclk.baidu.com
     - +.c-adash.m.taobao.com
@@ -299,7 +294,6 @@ payload:
     - +.c-nfa.jd.com
     - +.c.sayhi.360.cn
     - +.c.uaa.iqiyi.com
-    - +.cafe.github.com
     - +.cafe.github.com
     - +.cb.baidu.com
     - +.cbjs.baidu.com
@@ -322,7 +316,6 @@ payload:
     - +.click.uve.weibo.com
     - +.clickstream.sberbank.ru
     - +.clickstream.sberbank.ru
-    - +.clickstream.sberbank.ru
     - +.cloudflareinsights-cn.com
     - +.cloudflareinsights-cn.com
     - +.cloudflareinsights.com
@@ -331,11 +324,8 @@ payload:
     - +.cnaa123.com
     - +.cnlogs.umeng.com
     - +.cnlogs.umeng.com
-    - +.cnlogs.umeng.com
     - +.cnlogs.umengcloud.com
     - +.cnlogs.umengcloud.com
-    - +.cnlogs.umengcloud.com
-    - +.collector.github.com
     - +.collector.github.com
     - +.collector.xhamster.com
     - +.collector.xhamster.com
@@ -370,6 +360,7 @@ payload:
     - +.data.mistat.rus.xiaomi.com
     - +.data.mistat.xiaomi.com
     - +.data.mistat.xiaomi.com
+    - +.datayi.cn
     - +.dc-conf-o.api.leiniao.com
     - +.dc-conf-t.api.leiniao.com
     - +.dc-o.api.leiniao.com
@@ -389,14 +380,12 @@ payload:
     - +.dt.dbankcloud.ru
     - +.dualstack-logs.amap.com
     - +.dualstack-logs.amap.com
-    - +.dualstack-logs.amap.com
     - +.duiwai.baidu.com
     - +.dup.baidustatic.com
     - +.e.kuaishou.cn
     - +.e.kuaishou.com
     - +.e.mindbox.ru
     - +.e.qq.com
-    - +.e.stat.ykimg.com
     - +.e.stat.ykimg.com
     - +.e.stat.ykimg.com
     - +.eclick.baidu.com
@@ -430,6 +419,7 @@ payload:
     - +.fourier.taobao.com
     - +.fout.jp
     - +.fpb.sohu.com
+    - +.freshmarketer.com
     - +.g.163.com
     - +.g.click.taobao.com
     - +.g.mindbox.ru
@@ -438,7 +428,10 @@ payload:
     - +.gdt.qq.com
     - +.gdtimg.com
     - +.gemini.yahoo.com
+    - +.getsentry.com
     - +.gia.jd.com
+    - +.gio.ren
+    - +.giocdn.com
     - +.gmossp-sp.jp
     - +.go2.global
     - +.google-analytics-cn.com
@@ -465,6 +458,9 @@ payload:
     - +.gozendata.com
     - +.graph-fallback.instagram.com
     - +.graph.instagram.com
+    - +.growin.cn
+    - +.growingio.cn
+    - +.growingio.com
     - +.gs.amplitude.com
     - +.gs.amplitude.com
     - +.gs.eu.amplitude.com
@@ -474,10 +470,8 @@ payload:
     - +.gzads.com
     - +.h-adashx.ut.ele.me
     - +.h-adashx.ut.ele.me
-    - +.h-adashx.ut.ele.me
     - +.h-adashx.ut.taobao.com
     - +.h-adashx.ut.taobao.com
-    - +.h-adashx.ut.youku.com
     - +.h-adashx.ut.youku.com
     - +.h-adashx.ut.youku.com
     - +.h-adashx4yt.ut.taobao.com
@@ -486,6 +480,7 @@ payload:
     - +.hao123union.baidu.com
     - +.hm.baidu.com
     - +.hmma.baidu.com
+    - +.hotjar.com
     - +.hq-tracking.qq.com
     - +.htrace.wetvinfo.com
     - +.htrace.wetvinfo.com
@@ -511,8 +506,6 @@ payload:
     - +.imgstat.baidu.com
     - +.imp.go.sohu.com
     - +.impact-ad.jp
-    - +.in.applicationinsights.azure.com
-    - +.in.applicationinsights.azure.com
     - +.inner-active.mobi
     - +.innovid.com
     - +.insights-collector.gog.com
@@ -550,7 +543,6 @@ payload:
     - +.log-upload.mihoyo.com
     - +.log.dzen.ru
     - +.log.dzen.ru
-    - +.log.dzen.ru
     - +.log.hunantv.com
     - +.log.hunantv.com
     - +.log.mix.sina.com.cn
@@ -569,16 +561,15 @@ payload:
     - +.logger.qmai.cn
     - +.logs.amap.com
     - +.logs.amap.com
-    - +.logs.amap.com
     - +.logs.chelaile.net.cn
     - +.logupdate.avlyun.sec.miui.com
     - +.logupdate.avlyun.sec.miui.com
     - +.lqc006.com
     - +.lstat.youku.com
     - +.lstat.youku.com
-    - +.lstat.youku.com
     - +.lu.sogou.com
     - +.lu.sogoucdn.com
+    - +.luckyorange.com
     - +.m-adash.m.taobao.com
     - +.m-adash.m.taobao.com
     - +.m.aty.sohu.com
@@ -622,11 +613,11 @@ payload:
     - +.mobwithad.com
     - +.monitor.music.qq.com
     - +.monitor.music.qq.com
-    - +.monitor.music.qq.com
     - +.monitor.uu.qq.com
     - +.monitor.uu.qq.com
     - +.mopub.com
     - +.mountain.zhidao.baidu.com
+    - +.mouseflow.com
     - +.mpush.qq.com
     - +.ms.dzen.ru
     - +.ms.vk.com
@@ -656,7 +647,6 @@ payload:
     - +.optimus-ads.amap.com
     - +.p-log.ykimg.com
     - +.p-log.ykimg.com
-    - +.p-log.ykimg.com
     - +.p.aty.sohu.com
     - +.p4p.sina.com.cn
     - +.pagead.l.google.com
@@ -673,7 +663,6 @@ payload:
     - +.panplayable-toutiao-b.com
     - +.panplayable-toutiao.com
     - +.partnerad.l.google.com
-    - +.passport-log.youku.com
     - +.passport-log.youku.com
     - +.passport-log.youku.com
     - +.paypalbeacon.com
@@ -693,7 +682,6 @@ payload:
     - +.pingjs.qq.com
     - +.pixel.facebook.com
     - +.pl.youku.com
-    - +.plbslog.umeng.com
     - +.plbslog.umeng.com
     - +.plbslog.umeng.com
     - +.pmir.3g.qq.com
@@ -725,7 +713,6 @@ payload:
     - +.report.qqweb.qq.com
     - +.report.tencentmusic.com
     - +.report.tencentmusic.com
-    - +.report.tencentmusic.com
     - +.res.hunantv.com
     - +.resolve.umeng.com
     - +.retcode.taobao.com
@@ -734,7 +721,6 @@ payload:
     - +.rmonitor.qq.com
     - +.rmonitor.qq.com
     - +.rs.sinajs.cn
-    - +.s-adashx.ut.youku.com
     - +.s-adashx.ut.youku.com
     - +.s-adashx.ut.youku.com
     - +.s.360.cn
@@ -751,18 +737,24 @@ payload:
     - +.sbermarketing.ru
     - +.sclick.baidu.com
     - +.sdkclick.mobile.sina.cn
+    - +.segment.com
+    - +.segment.io
+    - +.segmenthub.com
+    - +.segmentify.com
     - +.sensors.umetrip.com.cn
+    - +.sentry-cdn.com
     - +.sentry.d.mi.com
     - +.sentry.d.mi.com
     - +.sentry.d.xiaomi.net
     - +.sentry.d.xiaomi.net
+    - +.sentry.dev
+    - +.sentry.io
     - +.sentry.music.163.com
     - +.sentry.music.163.com
     - +.serving-sys.com
     - +.sf3-ttcdn-tos.pstatp.com
     - +.shhs-ydd8x2.yjrmss.cn
     - +.shoppingads.cn
-    - +.shuqistat.com
     - +.shuqistat.com
     - +.shuzilm.cn
     - +.slog.sina.cn
@@ -785,14 +777,10 @@ payload:
     - +.stat.m.jd.com
     - +.stat.y.qq.com
     - +.stat.y.qq.com
-    - +.stat.y.qq.com
     - +.stat.youku.com
     - +.stat.youku.com
-    - +.stat.youku.com
-    - +.static.hotjar.com
     - +.static.javhd.com
     - +.static.sensorsdata.cn
-    - +.statis.api.3g.youku.com
     - +.statis.api.3g.youku.com
     - +.statis.api.3g.youku.com
     - +.stats.music.xiaomi.com
@@ -844,8 +832,6 @@ payload:
     - +.ugdtimg.com
     - +.ulogs.umeng.com
     - +.ulogs.umeng.com
-    - +.ulogs.umeng.com
-    - +.ulogs.umengcloud.com
     - +.ulogs.umengcloud.com
     - +.ulogs.umengcloud.com
     - +.union.baidu.com
@@ -859,20 +845,15 @@ payload:
     - +.utoken.umeng.com
     - +.v6-adashx.ut.amap.com
     - +.v6-adashx.ut.amap.com
-    - +.v6-adashx.ut.amap.com
     - +.v6-adashx.ut.cainiao.com
     - +.v6-adashx.ut.cainiao.com
-    - +.v6-adashx.ut.cainiao.com
-    - +.v6-adashx.ut.ele.me
     - +.v6-adashx.ut.ele.me
     - +.v6-adashx.ut.ele.me
     - +.v6-adashx.ut.taobao.com
     - +.v6-adashx.ut.taobao.com
-    - +.v6-adashx.ut.youku.com
     - +.v6-adashx.ut.youku.com
     - +.v6-adashx.ut.youku.com
     - +.vk-analytics.ru
-    - +.volceapplog.com
     - +.volceapplog.com
     - +.w.cnzz.com
     - +.wangmeng.baidu.com
@@ -922,6 +903,7 @@ payload:
     - adblogger.vk.ru
     - adeventtracker.spotify.com
     - adfstat.yandex.ru
+    - ads-api.twitter.com
     - ads-gate.wildberries.ru
     - ads-img.mozilla.org
     - ads-integration.rustore.ru
@@ -987,7 +969,6 @@ payload:
     - api.mindbox.ru
     - apilog-web.acfun.cn
     - apilog-web.acfun.cn
-    - apilog-web.acfun.cn
     - b2.mail.ru
     - beginners-adv.ozon.ru
     - bloodhound.spotify.com
@@ -999,15 +980,8 @@ payload:
     - clck.yango.com
     - click.rustore.ru
     - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
     - copilot-telemetry.githubusercontent.com
     - crashlyticsreports-pa.googleapis.com
-    - dc.applicationinsights.azure.com
-    - dc.applicationinsights.azure.com
-    - dc.services.visualstudio.com
     - dc.services.visualstudio.com
     - disney.my.sentry.io
     - disney.my.sentry.io
@@ -1020,22 +994,16 @@ payload:
     - incoming-telemetry.thunderbird.net
     - incoming.telemetry.mozilla.org
     - informer.yandex.ru
-    - live.applicationinsights.azure.com
-    - live.applicationinsights.azure.com
     - log-sdk.gifshow.com
     - log-sdk.gifshow.com
     - log.strm.yandex.ru
     - log.strm.yandex.ru
     - log3-applog-hl.fqnovel.com
     - log3-applog-hl.fqnovel.com
-    - log3-applog-hl.fqnovel.com
-    - log3-applog.fqnovel.com
     - log3-applog.fqnovel.com
     - log3-applog.fqnovel.com
     - log5-applog-hl.fqnovel.com
     - log5-applog-hl.fqnovel.com
-    - log5-applog-hl.fqnovel.com
-    - log5-applog.fqnovel.com
     - log5-applog.fqnovel.com
     - log5-applog.fqnovel.com
     - logs.ads.vungle.com
@@ -1080,17 +1048,12 @@ payload:
     - report.ap.yandex-net.ru
     - rs.mail.ru
     - rt.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - rtlog3-applog-hl.fqnovel.com
     - rtlog3-applog-hl.fqnovel.com
     - rtlog3-applog-hl.fqnovel.com
     - rtlog3-applog.fqnovel.com
     - rtlog3-applog.fqnovel.com
-    - rtlog3-applog.fqnovel.com
     - rtlog5-applog-hl.fqnovel.com
     - rtlog5-applog-hl.fqnovel.com
-    - rtlog5-applog-hl.fqnovel.com
-    - rtlog5-applog.fqnovel.com
     - rtlog5-applog.fqnovel.com
     - rtlog5-applog.fqnovel.com
     - sentry-ng.g.smailru.net
@@ -1137,7 +1100,8 @@ payload:
     - stats.telega.info
     - stats.vk-portal.net
     - stats.vk-portal.net
-    - stats.vk-portal.net
+    - stats.wordpress.com
+    - stats.wp.com
     - t.mail.ru
     - target.vk.com
     - top-staging.mail.ru

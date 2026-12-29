@@ -632,6 +632,7 @@ payload:
     - DOMAIN-SUFFIX,aihuishou.com
     - DOMAIN-SUFFIX,aiketour.com
     - DOMAIN-SUFFIX,aiops.com
+    - DOMAIN-SUFFIX,aipage.cn
     - DOMAIN-SUFFIX,aipage.com
     - DOMAIN-SUFFIX,aipai.com
     - DOMAIN-SUFFIX,aiqicha.cn
@@ -958,6 +959,7 @@ payload:
     - DOMAIN-SUFFIX,baidupan.com
     - DOMAIN-SUFFIX,baidupcs.com
     - DOMAIN-SUFFIX,baidustatic.com
+    - DOMAIN-SUFFIX,baiduyijian.com
     - DOMAIN-SUFFIX,baiduyuncdn.cn
     - DOMAIN-SUFFIX,baiduyuncdn.com
     - DOMAIN-SUFFIX,baiduyuncdn.net
@@ -1024,6 +1026,7 @@ payload:
     - DOMAIN-SUFFIX,bce-cdn.com
     - DOMAIN-SUFFIX,bce-cdn.net
     - DOMAIN-SUFFIX,bcebos.com
+    - DOMAIN-SUFFIX,bcehost.com
     - DOMAIN-SUFFIX,bcelive.com
     - DOMAIN-SUFFIX,bcfmglobal.com
     - DOMAIN-SUFFIX,bcvbw.com
@@ -2255,6 +2258,7 @@ payload:
     - DOMAIN-SUFFIX,cydiabc.top
     - DOMAIN-SUFFIX,cyol.com
     - DOMAIN-SUFFIX,cyol.net
+    - DOMAIN-SUFFIX,cysuo.com
     - DOMAIN-SUFFIX,cyts.com
     - DOMAIN-SUFFIX,cytxl.com.cn
     - DOMAIN-SUFFIX,cyzone.cn

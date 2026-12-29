@@ -566,6 +566,7 @@ payload:
     - +.aihuishou.com
     - +.aiketour.com
     - +.aiops.com
+    - +.aipage.cn
     - +.aipage.com
     - +.aipai.com
     - +.aiqicha.cn
@@ -892,6 +893,7 @@ payload:
     - +.baidupan.com
     - +.baidupcs.com
     - +.baidustatic.com
+    - +.baiduyijian.com
     - +.baiduyuncdn.cn
     - +.baiduyuncdn.com
     - +.baiduyuncdn.net
@@ -958,6 +960,7 @@ payload:
     - +.bce-cdn.com
     - +.bce-cdn.net
     - +.bcebos.com
+    - +.bcehost.com
     - +.bcelive.com
     - +.bcfmglobal.com
     - +.bcvbw.com
@@ -2189,6 +2192,7 @@ payload:
     - +.cydiabc.top
     - +.cyol.com
     - +.cyol.net
+    - +.cysuo.com
     - +.cyts.com
     - +.cytxl.com.cn
     - +.cyzone.cn
