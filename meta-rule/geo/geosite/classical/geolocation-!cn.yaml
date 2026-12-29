@@ -12,6 +12,7 @@ payload:
     - DOMAIN,adeventtracker.spotify.com
     - DOMAIN,adfstat.yandex.ru
     - DOMAIN,adobeereg.com
+    - DOMAIN,ads-api.twitter.com
     - DOMAIN,ads-gate.wildberries.ru
     - DOMAIN,ads-img.mozilla.org
     - DOMAIN,ads-integration.rustore.ru
@@ -101,7 +102,6 @@ payload:
     - DOMAIN,crl.versign.net
     - DOMAIN,databank.worldbank.org
     - DOMAIN,datarouter.apps.netherrealm.com
-    - DOMAIN,dc.applicationinsights.azure.com
     - DOMAIN,dc.services.visualstudio.com
     - DOMAIN,deribit.cdn.prismic.io
     - DOMAIN,deutschewelle.h-cdn.com
@@ -130,7 +130,6 @@ payload:
     - DOMAIN,licdn.cn.cdn20.com
     - DOMAIN,link.theplatform.com
     - DOMAIN,live-patreon-marketing.pantheonsite.io
-    - DOMAIN,live.applicationinsights.azure.com
     - DOMAIN,log.strm.yandex.ru
     - DOMAIN,loyalnost-adv.ozon.ru
     - DOMAIN,marketing-info.wildberries.ru
@@ -224,6 +223,8 @@ payload:
     - DOMAIN,stats.rustore.ru
     - DOMAIN,stats.telega.info
     - DOMAIN,stats.vk-portal.net
+    - DOMAIN,stats.wordpress.com
+    - DOMAIN,stats.wp.com
     - DOMAIN,stdtime.gov.hk
     - DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
     - DOMAIN,supercell.helpshift.com
@@ -405,6 +406,7 @@ payload:
     - DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
     - DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
     - DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$
+    - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
     - DOMAIN-SUFFIX,000webhost.com
     - DOMAIN-SUFFIX,01.org
     - DOMAIN-SUFFIX,02weqj32.com
@@ -12947,6 +12949,7 @@ payload:
     - DOMAIN-SUFFIX,institut-tibetain.org
     - DOMAIN-SUFFIX,instituteofwar.org
     - DOMAIN-SUFFIX,insuyo.xyz
+    - DOMAIN-SUFFIX,int-azure-api.net
     - DOMAIN-SUFFIX,intagram.com
     - DOMAIN-SUFFIX,intagrm.com
     - DOMAIN-SUFFIX,intc.com
@@ -16802,6 +16805,7 @@ payload:
     - DOMAIN-SUFFIX,namethatpornad.com
     - DOMAIN-SUFFIX,namu.wiki
     - DOMAIN-SUFFIX,nan-net.com
+    - DOMAIN-SUFFIX,nano.org
     - DOMAIN-SUFFIX,nanopool.org
     - DOMAIN-SUFFIX,nantobank.co.jp
     - DOMAIN-SUFFIX,nanyang.com
@@ -20095,6 +20099,7 @@ payload:
     - DOMAIN-SUFFIX,regiongold.com
     - DOMAIN-SUFFIX,registerhulu.com
     - DOMAIN-SUFFIX,registeridm.com
+    - DOMAIN-SUFFIX,regprivate.ru
     - DOMAIN-SUFFIX,reiporno.com
     - DOMAIN-SUFFIX,relateiq.com
     - DOMAIN-SUFFIX,religionnews.com
@@ -21997,6 +22002,7 @@ payload:
     - DOMAIN-SUFFIX,starott.com
     - DOMAIN-SUFFIX,starp2p.com
     - DOMAIN-SUFFIX,starplus.com
+    - DOMAIN-SUFFIX,starrails.com
     - DOMAIN-SUFFIX,starship-ent.com
     - DOMAIN-SUFFIX,starsze.icu
     - DOMAIN-SUFFIX,start.com
@@ -23881,6 +23887,7 @@ payload:
     - DOMAIN-SUFFIX,usvimosquito.com
     - DOMAIN-SUFFIX,usvimosquitoproject.com
     - DOMAIN-SUFFIX,utdstc.com
+    - DOMAIN-SUFFIX,utopia.cool
     - DOMAIN-SUFFIX,utopianpal.com
     - DOMAIN-SUFFIX,uug22.com
     - DOMAIN-SUFFIX,uug23.com
@@ -25363,6 +25370,7 @@ payload:
     - DOMAIN-SUFFIX,wimpmusic.com
     - DOMAIN-SUFFIX,windows
     - DOMAIN-SUFFIX,windows-int.net
+    - DOMAIN-SUFFIX,windows-ppe.net
     - DOMAIN-SUFFIX,windows.com
     - DOMAIN-SUFFIX,windows.net
     - DOMAIN-SUFFIX,windows.nl
